@@ -638,7 +638,7 @@ client.
 ## 16. Repository layout
 
 ```
-Claude_Demo/
+langgraph-assistant/
 ├── app.py              chat page (entry point)
 ├── mcp_server.py       MCP server (entry point)
 ├── assistant/          the assistant, as a package

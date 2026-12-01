@@ -122,7 +122,7 @@ complete. The free allowances are small. There are no user accounts.
 
 The full technical specification is the file ARCHITECTURE.md in the
 project's GitHub repository, at
-https://github.com/jcsmei/Claude_Demo/blob/main/ARCHITECTURE.md
+https://github.com/jcsmei/langgraph-assistant/blob/main/ARCHITECTURE.md
 It covers every component in detail, with diagrams, the reason behind
 each design choice, and a table of every parameter in the code. This
 document is the short version of it.

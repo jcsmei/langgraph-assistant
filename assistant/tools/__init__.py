@@ -13,7 +13,7 @@ from assistant.mcp_client import WEB_RESULTS, call_tavily
 
 logger = logging.getLogger("assistant.tools")
 
-GITHUB_REPO = "jcsmei/Claude_Demo"
+GITHUB_REPO = "jcsmei/langgraph-assistant"
 GITHUB_URL = f"https://api.github.com/repos/{GITHUB_REPO}/commits"
 # GitHub limits calls made without a login per network address, and a
 # hosting service shares addresses between apps, so results are reused

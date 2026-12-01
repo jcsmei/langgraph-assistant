@@ -32,7 +32,7 @@ bot able to explain itself to any reader, technical or not.
 
 ## Where is the code for this project?
 
-The code is public on GitHub at https://github.com/jcsmei/Claude_Demo/
+The code is public on GitHub at https://github.com/jcsmei/langgraph-assistant/
 The repository holds all the source code, the automated tests, the
 documents this bot searches, and a README that explains how to set up
 and run the project.

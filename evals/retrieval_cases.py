@@ -46,7 +46,7 @@ CASES = [
     ("How do you keep the API key safe?", "never written in the code"),
     ("How was this project built?", "an AI coding assistant"),
     ("Did an AI write this code?", "an AI coding assistant"),
-    ("Where can I see the code?", "github.com/jcsmei/Claude_Demo"),
+    ("Where can I see the code?", "github.com/jcsmei/langgraph-assistant"),
     ("What is this chat bot, and how does it know about itself?",
      "self-awareness is retrieval"),
     # Problems found and fixed
