@@ -1,5 +1,6 @@
 """Answer questions from stored documents (retrieval-augmented generation)."""
 
+import re
 from pathlib import Path
 
 from assistant.llm import ask
@@ -21,6 +22,19 @@ UNCLEAR_MESSAGE = (
     "its tools, how this project was built, the problems found along "
     "the way, and Jack Mei's background. What would you like to know?"
 )
+
+# Questions about the creator's years of experience or career always
+# end with a pointer to his LinkedIn profile.  The documents do not
+# state a number of years, and a model left to say so phrases it
+# unpredictably, so the pointer is added in code, word for word.
+CAREER_POINTER = (
+    "For his years of experience and full work history, please refer "
+    "to Jack's LinkedIn profile: https://www.linkedin.com/in/jcsmei209/"
+)
+CREATOR_WORDS = ("jack", "mei")
+CAREER_PATTERN = re.compile(
+    r"\b(years?|yrs?|exp|experience|career|work history|resume|cv|"
+    r"how long)\b")
 
 # How much of the conversation the model is shown.
 HISTORY_MESSAGES = 4
@@ -57,7 +71,10 @@ ANSWER_INSTRUCTIONS = (
     "question is only a greeting or thanks, or is too unclear to "
     "answer even with the conversation, reply with only the word "
     f"{UNCLEAR_SENTINEL}. If the context does not contain the facts "
-    f"needed to answer, reply with only the word {NOT_COVERED_SENTINEL}."
+    f"needed to answer, reply with only the word {NOT_COVERED_SENTINEL}, "
+    "never with a refusal in your own words. Only when the context "
+    "answers some of the question, answer that part, and do not "
+    "remark on what is missing or say that details are not provided."
 )
 REWRITE_INSTRUCTIONS = (
     "Rewrite the latest message as one question that can be understood "
@@ -110,6 +127,31 @@ def standalone_question(question, history=None, client=None):
     return rewritten
 
 
+def asks_about_career(text):
+    """Return True if `text` asks about the creator's experience."""
+    lowered = text.lower()
+    words = re.findall(r"[a-z]+", lowered)
+    return (any(word in words for word in CREATOR_WORDS)
+            and CAREER_PATTERN.search(lowered) is not None)
+
+
+def add_career_pointer(result, asked):
+    """Add the LinkedIn pointer to `result` when `asked` calls for it.
+
+    An answer gets the pointer as its last line.  A question the
+    documents do not cover is answered with the pointer alone, instead
+    of a refusal.
+    """
+    if not asks_about_career(asked) or result["status"] == "unclear":
+        return result
+    if result["status"] == "not_covered":
+        result.update(answer=CAREER_POINTER, status="answered",
+                      answered=True, sources=["about_me.md"])
+    elif CAREER_POINTER not in result["answer"]:
+        result["answer"] = f"{result['answer'].rstrip()}\n\n{CAREER_POINTER}"
+    return result
+
+
 def answer(question, collection, client=None, k=5, history=None,
            search_query=None):
     """Retrieve relevant chunks, then ask the model to answer from them.
@@ -147,9 +189,10 @@ def answer(question, collection, client=None, k=5, history=None,
     else:
         status = "answered"
         sources = sorted({chunk["source"] for chunk in chunks})
-    return {"answer": reply, "status": status,
-            "answered": status == "answered", "sources": sources,
-            "passages": chunks, "search_query": search_query}
+    result = {"answer": reply, "status": status,
+              "answered": status == "answered", "sources": sources,
+              "passages": chunks, "search_query": search_query}
+    return add_career_pointer(result, f"{question} {search_query}")
 
 
 if __name__ == "__main__":

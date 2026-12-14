@@ -41,30 +41,27 @@ https://www.linkedin.com/in/jcsmei209/
 
 ## What is Jack's work history and professional experience?
 
-Jack Mei has extensive hands-on experience with six employers: IBM
-(2025 to present), Neustar (2024 to 2025), Sigma Computing (2022 to 2024), SAP
-(2021 to 2022), FactSet (2020 to 2021) and the NYC Taxi and Limousine
-Commission. He began in business intelligence and data
+Jack Mei has extensive hands-on experience with six employers, newest
+first: IBM, Neustar, Sigma Computing, SAP, FactSet and the NYC Taxi and
+Limousine Commission. He began in business intelligence and data
 engineering, moved into technical consulting and support, and is now a
 technical solutions architect. For his years of experience and full
 work history, please refer to his LinkedIn profile at
 https://www.linkedin.com/in/jcsmei209/
 
-## What job titles has Jack held, and when?
+## What job titles has Jack held?
 
 Jack Mei's roles, newest first: Technical Solutions Architect, Data
-Integrations at IBM (September 2025 to present). Technical Solutions
-Architect, Partners at Neustar (September 2024 to August 2025). Senior
-Technical Support Engineer at Sigma Computing (August 2022 to August
-2024). Senior Technical Consultant at SAP (November 2021 to June
-2022). Data Implementation Specialist at FactSet (August 2020 to
-August 2021). Business Intelligence Developer at the NYC Taxi and
-Limousine Commission. All were in New York, NY.
+Integrations at IBM (current). Technical Solutions Architect, Partners
+at Neustar. Senior Technical Support Engineer at Sigma Computing.
+Senior Technical Consultant at SAP. Data Implementation Specialist at
+FactSet. Business Intelligence Developer at the NYC Taxi and Limousine
+Commission. All were in New York, NY.
 
 ## What is Jack's current role?
 
-Since September 2025 Jack has been a Technical Solutions Architect for
-Data Integrations at IBM in New York. He owns production data
+Jack is currently a Technical Solutions Architect for Data
+Integrations at IBM in New York. He owns production data
 pipelines and integrations end to end, from IBM Cloud Object Storage
 to external platforms: requirements gathering, REST API
 implementation, OpenShift deployment and automation, and ongoing
@@ -101,8 +98,7 @@ requests.
 
 ## What did Jack do at Neustar?
 
-At Neustar, from September 2024 to August 2025, Jack was a Technical
-Solutions Architect for Partners. He was the primary technical
+At Neustar, Jack was a Technical Solutions Architect for Partners. He was the primary technical
 architect for more than five strategic sell-side partners with
 multiple buy-side advertiser integrations. He monitored and
 troubleshot critical advertising metrics (impressions, clicks and
@@ -113,8 +109,7 @@ across partners.
 
 ## What did Jack do at Sigma Computing?
 
-At Sigma Computing, from August 2022 to August 2024, Jack was a Senior
-Technical Support Engineer. He led technical workshops that took
+At Sigma Computing, Jack was a Senior Technical Support Engineer. He led technical workshops that took
 customers from data ingestion and modeling to metric definitions and
 visualization, including setup workshops for dbt and Fivetran. He
 supported customers on Snowflake, Databricks and BigQuery, and
@@ -125,8 +120,7 @@ of 5.
 
 ## What did Jack do at SAP?
 
-At SAP, from November 2021 to June 2022, Jack was a Senior Technical
-Consultant for Signavio process analytics and data mining. He led
+At SAP, Jack was a Senior Technical Consultant for Signavio process analytics and data mining. He led
 product enablement for the sales team and workshops for external
 partners, helping more than five Fortune 500 clients implement process
 mining. He led technical requirements gathering with data and business
@@ -135,8 +129,7 @@ zero downtime.
 
 ## What did Jack do at FactSet?
 
-At FactSet, from August 2020 to August 2021, Jack was a Data
-Implementation Specialist. He implemented end-to-end data delivery
+At FactSet, Jack was a Data Implementation Specialist. He implemented end-to-end data delivery
 through FactSet's ETL application into databases such as SQL Server,
 Snowflake, MySQL, PostgreSQL and Oracle, and through Azure or AWS. He
 built and presented proofs of concept with live SQL coding and demos,

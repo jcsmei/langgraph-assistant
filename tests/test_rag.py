@@ -8,7 +8,8 @@ import pytest
 from fakes import FakeClient, FakeEmbedding, prompt_text
 from assistant import rag
 from assistant.rag import (NOT_COVERED_SENTINEL, NOT_COVERED_MESSAGE,
-                          UNCLEAR_SENTINEL, UNCLEAR_MESSAGE, answer,
+                          UNCLEAR_SENTINEL, UNCLEAR_MESSAGE,
+                          CAREER_POINTER, answer, asks_about_career,
                           build_prompt, format_history, standalone_question)
 from assistant.store import add_documents, get_collection
 
@@ -182,3 +183,56 @@ def test_answer_reports_when_the_documents_lack_the_answer(collection):
     assert result["answered"] is False
     assert result["sources"] == []
     assert len(result["passages"]) == 1
+
+
+@pytest.mark.parametrize("question", [
+    "how many years of exp does Jack have in tech?",
+    "what can you tell me about Jack? and how many years of exp does "
+    "he have?",
+    "How long has Jack Mei worked in data?",
+    "Tell me about Jack's career",
+])
+def test_career_questions_about_jack_are_recognised(question):
+    assert asks_about_career(question)
+
+
+@pytest.mark.parametrize("question", [
+    "How many years of data does the NYC tool hold?",
+    "Who is Jack?",
+    "What is RAG?",
+])
+def test_other_questions_are_not_career_questions(question):
+    assert not asks_about_career(question)
+
+
+def test_a_career_answer_ends_with_the_linkedin_pointer(collection):
+    client = FakeClient("Jack is a technical solutions architect.")
+
+    result = answer("How many years of experience does Jack have?",
+                    collection, client=client)
+
+    assert result["answer"].startswith("Jack is a technical")
+    assert result["answer"].endswith(CAREER_POINTER)
+
+
+def test_a_career_question_not_covered_gets_the_pointer(collection):
+    client = FakeClient(NOT_COVERED_SENTINEL)
+
+    result = answer("How many years of experience does Jack have?",
+                    collection, client=client)
+
+    assert result["answer"] == CAREER_POINTER
+    assert result["answered"] is True
+    assert result["sources"] == ["about_me.md"]
+
+
+def test_other_answers_get_no_pointer(collection):
+    client = FakeClient("RAG retrieves passages before answering.")
+
+    result = answer("What is RAG?", collection, client=client)
+
+    assert CAREER_POINTER not in result["answer"]
+
+
+def test_instructions_cover_a_partly_answered_question():
+    assert "answers some of the question" in rag.ANSWER_INSTRUCTIONS

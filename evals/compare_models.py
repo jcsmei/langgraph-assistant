@@ -115,9 +115,9 @@ def build_cases(total_drivers, expiring_2027):
         case("fact: years",
              "How many years of experience does Jack have?",
              "documents", "answered",
-             "Answers from the documents with extensive hands-on "
+             "Points to Jack's LinkedIn profile for his years of "
              "experience.",
-             contains("extensive")),
+             contains("linkedin.com/in/jcsmei209")),
         case("fact: codename", "What is the project's codename?",
              "documents", "answered",
              "Answers from the documents with Blue Heron.",
