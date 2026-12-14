@@ -179,6 +179,8 @@ CASES = [
      "full career history and timeline"),
     ("how many years of exp does Jack have in tech?",
      "full career history and timeline"),
+    ("what can you tell me about Jack? and how many years of exp does "
+     "he have?", "please refer to his LinkedIn profile"),
     ("What does Jack do at IBM?", "IBM Cloud Object Storage"),
     ("What did he do at Sigma?", "4,000 tickets"),
     ("What experience does Jack have with AI agents?", "LangGraph"),

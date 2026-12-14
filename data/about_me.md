@@ -7,7 +7,9 @@ architect based in New York, NY, with extensive hands-on experience
 across the public sector, finance, a fast-growing SaaS startup, and enterprise
 AdTech and MarTech. His work covers end-to-end data solutions: data
 pipelines, ETL, data modeling, analytics and system-level technical
-advisory, on both legacy and modern data stacks.
+advisory, on both legacy and modern data stacks. For his years of
+experience and full work history, please refer to his LinkedIn profile
+at https://www.linkedin.com/in/jcsmei209/
 
 ## How can I contact Jack Mei?
 
@@ -44,7 +46,9 @@ Jack Mei has extensive hands-on experience with six employers: IBM
 (2021 to 2022), FactSet (2020 to 2021) and the NYC Taxi and Limousine
 Commission. He began in business intelligence and data
 engineering, moved into technical consulting and support, and is now a
-technical solutions architect.
+technical solutions architect. For his years of experience and full
+work history, please refer to his LinkedIn profile at
+https://www.linkedin.com/in/jcsmei209/
 
 ## What job titles has Jack held, and when?
 
