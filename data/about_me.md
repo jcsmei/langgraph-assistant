@@ -3,8 +3,8 @@
 ## Who is Jack Mei?
 
 Jack Mei is the creator of this demo. He is a technical solutions
-architect based in New York, NY, with 9 years of experience across the
-public sector, finance, a fast-growing SaaS startup, and enterprise
+architect based in New York, NY, with extensive hands-on experience
+across the public sector, finance, a fast-growing SaaS startup, and enterprise
 AdTech and MarTech. His work covers end-to-end data solutions: data
 pipelines, ETL, data modeling, analytics and system-level technical
 advisory, on both legacy and modern data stacks.
@@ -33,15 +33,15 @@ Limousine Commission. This is his full work history.
 
 ## How many years of experience does Jack have?
 
-Jack Mei has 9 years of professional experience. His career began in
-January 2018.
+Jack Mei has extensive hands-on professional experience. This
+profile does not state a number of years.
 
 ## What is Jack's work history and professional experience?
 
-Jack Mei has 9 years of experience with six employers: IBM (2025 to
-present), Neustar (2024 to 2025), Sigma Computing (2022 to 2024), SAP
+Jack Mei has extensive hands-on experience with six employers: IBM
+(2025 to present), Neustar (2024 to 2025), Sigma Computing (2022 to 2024), SAP
 (2021 to 2022), FactSet (2020 to 2021) and the NYC Taxi and Limousine
-Commission (2018 to 2020). He began in business intelligence and data
+Commission. He began in business intelligence and data
 engineering, moved into technical consulting and support, and is now a
 technical solutions architect.
 
@@ -54,8 +54,7 @@ Technical Support Engineer at Sigma Computing (August 2022 to August
 2024). Senior Technical Consultant at SAP (November 2021 to June
 2022). Data Implementation Specialist at FactSet (August 2020 to
 August 2021). Business Intelligence Developer at the NYC Taxi and
-Limousine Commission (January 2018 to July 2020). All were in New
-York, NY.
+Limousine Commission. All were in New York, NY.
 
 ## What is Jack's current role?
 
@@ -142,8 +141,8 @@ teams.
 
 ## What did Jack do at the NYC Taxi and Limousine Commission?
 
-At the NYC Taxi and Limousine Commission, from January 2018 to July
-2020, Jack was a Business Intelligence Developer. He led an
+At the NYC Taxi and Limousine Commission, Jack was a Business
+Intelligence Developer. He led an
 agency-wide modernization of self-service reporting with Tableau and
 SSRS. He built Python ETL pipelines that centralized data from SQL
 servers, legacy Access databases, CSV and flat files, and designed

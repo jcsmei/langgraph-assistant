@@ -29,8 +29,8 @@ def test_contains_passes_despite_a_special_space():
 def test_contains_needs_every_phrase_and_contains_any_needs_one():
     assert contains("alpha", "beta")("Alpha and Beta")
     assert not contains("alpha", "beta")("Alpha only")
-    assert contains_any("9", "nine")("He has nine years")
-    assert not contains_any("9", "nine")("He has ten years")
+    assert contains_any("blue", "heron")("A heron flew past")
+    assert not contains_any("blue", "heron")("A kite flew past")
 
 
 def test_excludes_fails_when_the_phrase_appears():

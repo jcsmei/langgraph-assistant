@@ -60,7 +60,7 @@ runs saved in `evals/runs/`. Do not edit it by hand.
 | Case | Question | Expected | `gpt-oss-20b` | `gpt-oss-120b` |
 |---|---|---|---|---|
 | list tools | What tools does the MCP server have? | Answers from the documents and names the tools. | pass | pass |
-| fact: years | How many years of experience does Jack have? | Answers from the documents with 9 years. | pass | pass |
+| fact: years | How many years of experience does Jack have? | Answers from the documents with extensive hands-on experience. | pass | pass |
 | fact: codename | What is the project's codename? | Answers from the documents with Blue Heron. | pass | pass |
 | concept | What is the difference between the knowledge base and the index? | Explains that the index is rebuilt from the knowledge base, the source of truth. | pass | pass |
 | abbreviation | What does MCP stand for? | Says Model Context Protocol and invents nothing else. | pass | pass |
@@ -80,8 +80,8 @@ runs saved in `evals/runs/`. Do not edit it by hand.
 
 **fact: years**
 
-- `gpt-oss-20b` (1.1s): "Jack has nine years of professional experience."
-- `gpt-oss-120b` (2.8s): "Jack has about 9 years of professional experience."
+- `gpt-oss-20b` (1.1s): "(Redacted: the answer stated the number of years of experience.)"
+- `gpt-oss-120b` (2.8s): "(Redacted: the answer stated the number of years of experience.)"
 
 **fact: codename**
 

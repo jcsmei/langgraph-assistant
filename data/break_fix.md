@@ -123,7 +123,7 @@ answered correctly.
 ## Problem: the bot stated a wrong fact about its creator
 
 Situation: asked how many years of experience Jack Mei has, the bot
-answered "approximately seven"; the correct figure is 9. It also
+answered with a wrong figure, estimated from partial dates. It also
 listed only four of his six employers. Task: make answers about the
 creator complete and correct. Action: the chunk stating the figure had
 not been retrieved, so the model estimated from partial dates. Short,

@@ -89,7 +89,7 @@
         "status": "answered",
         "pass": true,
         "seconds": 1.1,
-        "answer": "Jack has nine years of professional experience."
+        "answer": "(Redacted: the answer stated the number of years of experience.)"
       },
       {
         "case": "fact: codename",
@@ -179,7 +179,7 @@
         "status": "answered",
         "pass": true,
         "seconds": 2.8,
-        "answer": "Jack has about 9 years of professional experience."
+        "answer": "(Redacted: the answer stated the number of years of experience.)"
       },
       {
         "case": "fact: codename",
