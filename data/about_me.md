@@ -33,8 +33,9 @@ Limousine Commission. This is his full work history.
 
 ## How many years of experience does Jack have?
 
-Jack Mei has extensive hands-on professional experience. This
-profile does not state a number of years.
+Jack Mei has extensive hands-on professional experience in tech. For
+his full career history and timeline, see his LinkedIn profile at
+https://www.linkedin.com/in/jcsmei209/
 
 ## What is Jack's work history and professional experience?
 
