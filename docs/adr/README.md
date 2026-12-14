@@ -26,6 +26,8 @@ made.
 | [ADR-0015](0015-hybrid-workflow-and-agent.md) | Hybrid: a deterministic workflow, with an agent for data analysis | 2026-10-30 | Accepted |
 | [ADR-0016](0016-observability-and-system-of-record.md) | Observability and the system of record | 2026-10-15 | Proposed |
 | [ADR-0017](0017-duckdb-analytical-store.md) | DuckDB, in memory, as the analytical store | 2026-10-11 | Accepted; amends ADR-0006 |
+| [ADR-0018](0018-model-evaluation-practice.md) | Evaluate models as champion and challenger, with regression runs | 2026-12-14 | Accepted; extends ADR-0004 |
+| [ADR-0019](0019-knowledge-graph-neo4j.md) | A curated knowledge graph in Neo4j for marketing terms | 2026-11-18 | Proposed |
 
 **Statuses.** Proposed: under discussion. Accepted: in force.
 Amended: partly changed by a later record. Superseded: replaced.
